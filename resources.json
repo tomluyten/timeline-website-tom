@@ -1,0 +1,3632 @@
+[
+{
+"t": "3D hubs",
+"u": "https://www.hubs.com/",
+"c": [
+"makerspaces"
+],
+"g": [
+"3D printing",
+"directory",
+"hubs"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "A-BLOK",
+"u": "http://www.a-blok.com/en/",
+"c": [
+"studios"
+],
+"g": [
+"experiences",
+"installation",
+"interactive"
+],
+"k": "link",
+"d": "2017-01-29"
+},
+{
+"t": "Aaron Koblin",
+"u": "http://www.aaronkoblin.com/",
+"c": [
+"studios"
+],
+"g": [
+"data visualisation",
+"digital sculpture",
+"web"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "ABe Pazos",
+"u": "https://hamoid.com/",
+"c": [
+"studios"
+],
+"g": [
+"3d",
+"generative",
+"processing"
+],
+"k": "link",
+"d": "2016-06-14"
+},
+{
+"t": "ACKspace Heerlen",
+"u": "https://ackspace.nl/wiki/Main_Page",
+"c": [
+"makerspaces"
+],
+"g": [
+"diy",
+"electronics",
+"hackspace",
+"heerlen",
+"makers"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "ACT lighting design",
+"u": "https://www.actlightingdesign.com/",
+"c": [
+"studios"
+],
+"g": [
+"architecture",
+"design",
+"lighting"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "After the flood",
+"u": "http://aftertheflood.co/",
+"c": [
+"studios"
+],
+"g": [
+"data visualisation"
+],
+"k": "link",
+"d": "2016-01-18"
+},
+{
+"t": "Akira Wakita laboratory",
+"u": "http://wakita.sfc.keio.ac.jp/index.html",
+"c": [
+"studios"
+],
+"g": [
+"experiments",
+"interaction",
+"lab",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Alberto Seveso",
+"u": "https://www.behance.net/indiffidentphs/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Apparation – Klaus Obermaier",
+"u": "https://www.youtube.com/watch?v=-wVq41Bi2yE",
+"c": [
+"inspiration"
+],
+"g": [
+"dance",
+"live",
+"projection mapping"
+],
+"k": "video",
+"d": "2015-08-17"
+},
+{
+"t": "Ari Weinkle",
+"u": "http://ariweinkle.com/",
+"c": [
+"inspiration"
+],
+"g": [
+"3d",
+"colors",
+"generative"
+],
+"k": "link",
+"d": "2016-06-14"
+},
+{
+"t": "ART+COM",
+"u": "http://www.artcom.de/",
+"c": [
+"studios"
+],
+"g": [
+"installations",
+"interaction",
+"kinetic",
+"physical"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Artificial Rome",
+"u": "http://www.artificialrome.com/",
+"c": [
+"studios"
+],
+"g": [
+"future",
+"installation",
+"scenario",
+"web"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "Artists and engineers",
+"u": "http://www.artistsandengineers.co.uk/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"light"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "Aurora Mechanica",
+"u": "http://www.aurorameccanica.it/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"museum",
+"projection"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "AuroraMeccanica – La Gabbia",
+"u": "https://www.youtube.com/watch?v=1etPOsek3aQ",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"birds",
+"cage",
+"installation",
+"interactive",
+"projection"
+],
+"k": "video",
+"d": "2015-10-13"
+},
+{
+"t": "Automate the boring stuff",
+"u": "https://automatetheboringstuff.com/chapter1/",
+"c": [
+"course"
+],
+"g": [
+"automate",
+"boring",
+"course",
+"online",
+"python"
+],
+"k": "link",
+"d": "2015-09-23"
+},
+{
+"t": "Axoloti",
+"u": "http://www.axoloti.com/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"electronics",
+"generative",
+"music"
+],
+"k": "link",
+"d": "2016-01-18"
+},
+{
+"t": "Bartholomäus Traubeck",
+"u": "http://www.traubeck.com/",
+"c": [
+"studios"
+],
+"g": [
+"museum",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "basil.js",
+"u": "http://www.basiljs.ch/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"framework",
+"generative art",
+"javascript"
+],
+"k": "link",
+"d": "2015-08-17"
+},
+{
+"t": "Beatrice Lartigue",
+"u": "http://epure.it/",
+"c": [
+"studios"
+],
+"g": [
+"graphic",
+"installation",
+"lab212",
+"urban"
+],
+"k": "link",
+"d": "2015-09-11"
+},
+{
+"t": "Beautiful programming",
+"u": "http://beautifulprogramming.com/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"aesthetics",
+"code",
+"creative code",
+"processing"
+],
+"k": "link",
+"d": "2016-01-22"
+},
+{
+"t": "Benjamin Gaulon",
+"u": "http://www.recyclism.com/",
+"c": [
+"studios"
+],
+"g": [
+"critical design",
+"hack",
+"installations",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "Ben’s electronics",
+"u": "https://benselectronics.nl/",
+"c": [
+"shops"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Bits and parts",
+"u": "https://www.bitsandparts.eu/Home/c1",
+"c": [
+"shops"
+],
+"g": [
+"arduino",
+"electronics",
+"shop"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Book of shaders",
+"u": "https://thebookofshaders.com/",
+"c": [
+"course"
+],
+"g": [
+"course",
+"glsl",
+"shaders"
+],
+"k": "link",
+"d": "2016-11-10"
+},
+{
+"t": "Branch out – converstation with a stranger",
+"u": "http://itp.nyu.edu/~tlc345/blog/branch-out-start-a-conversation-with-a-stranger/",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"installation",
+"physicial",
+"public",
+"social"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "Breakout js",
+"u": "http://breakoutjs.com/",
+"c": [
+"software"
+],
+"g": [
+"arduino",
+"breakout",
+"js"
+],
+"k": "link",
+"d": "2015-11-04"
+},
+{
+"t": "Brendan Dawes",
+"u": "http://www.brendandawes.com/",
+"c": [
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2019-01-12"
+},
+{
+"t": "Bret Victor",
+"u": "http://worrydream.com/",
+"c": [
+"theory"
+],
+"g": [
+"interfaces",
+"programming"
+],
+"k": "link",
+"d": "2015-12-03"
+},
+{
+"t": "C4 ios",
+"u": "http://c4ios.com/",
+"c": [
+"electronics"
+],
+"g": [
+"C4",
+"code",
+"creatively",
+"ios"
+],
+"k": "link",
+"d": "2016-03-23"
+},
+{
+"t": "checksum5",
+"u": "http://www.checksum5.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"vvvv"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Chris Milk",
+"u": "http://milk.co/",
+"c": [
+"installation",
+"studios"
+],
+"g": [
+"installation",
+"VR"
+],
+"k": "link",
+"d": "2017-10-10"
+},
+{
+"t": "Chris o Shea",
+"u": "http://www.chrisoshea.org/",
+"c": [
+"studios"
+],
+"g": [
+"digital toys",
+"installations"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "CHRIS SUGRUE",
+"u": "http://csugrue.com/",
+"c": [
+"research",
+"studios"
+],
+"g": [
+"installation",
+"interactive systems",
+"research"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "CIID",
+"u": "http://www.ciid.dk/",
+"c": [
+"institute",
+"schools"
+],
+"g": [
+"interaction",
+"research",
+"school"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Cinimod studios",
+"u": "http://www.cinimodstudio.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"physical"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Clayton Shonkwiler",
+"u": "http://shonkwiler.org/",
+"c": [
+"studios"
+],
+"g": [
+"geometric",
+"maths",
+"patterns"
+],
+"k": "link",
+"d": "2016-01-06"
+},
+{
+"t": "Color dodge",
+"u": "http://colordodge.com/",
+"c": [
+"studios"
+],
+"g": [
+"creative coding",
+"processing"
+],
+"k": "link",
+"d": "2016-01-22"
+},
+{
+"t": "complexification",
+"u": "http://www.complexification.net/gallery/",
+"c": [
+"electronics",
+"inspiration"
+],
+"g": [
+"art",
+"code",
+"gallery",
+"generative"
+],
+"k": "link",
+"d": "2016-10-31"
+},
+{
+"t": "Corneel Cannaerts",
+"u": "http://www.cannaerts.cc/",
+"c": [
+"studios"
+],
+"g": [
+"installations",
+"object",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "creative applications",
+"u": "http://www.creativeapplications.net/",
+"c": [
+"inspiration"
+],
+"g": [
+"creative technology",
+"daily",
+"news",
+"projects"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "Creative Coding Examples",
+"u": "https://medium.com/@angelicabraccia/creative-coding-76d9310962d5",
+"c": [
+"inspiration"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Creative Coding Link List (huge)",
+"u": "https://github.com/terkelg/awesome-creative-coding",
+"c": [
+"other"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Crew",
+"u": "https://crew.brussels/en",
+"c": [
+"studios"
+],
+"g": [
+"narrative",
+"performance",
+"research",
+"storytelling",
+"theatre"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Critter & Guitari",
+"u": "http://www.critterandguitari.com/",
+"c": [
+"product",
+"studios"
+],
+"g": [
+"controller",
+"instruments",
+"music",
+"video"
+],
+"k": "link",
+"d": "2015-09-08"
+},
+{
+"t": "Culture crew",
+"u": "http://www.culturecrew.be/",
+"c": [
+"studios"
+],
+"g": [
+"assistance",
+"consulting",
+"service"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "D3.js",
+"u": "http://d3js.org/",
+"c": [
+"software"
+],
+"g": [
+"data visualisation",
+"framework",
+"javascript",
+"library"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Daily tous les jours",
+"u": "http://www.dailytouslesjours.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"public",
+"space"
+],
+"k": "link",
+"d": "2016-11-28"
+},
+{
+"t": "Darsha Hewitt",
+"u": "http://www.darsha.org/",
+"c": [
+"research",
+"studios",
+"theory"
+],
+"g": [
+"domestic home",
+"installation art",
+"research"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "Data vis Berlin",
+"u": "https://datavis.berlin/",
+"c": [
+"data visualization"
+],
+"g": [
+"data",
+"resources",
+"vis",
+"vizualisaton"
+],
+"k": "link",
+"d": "2018-10-10"
+},
+{
+"t": "DAVID (kunst x zorg)",
+"u": "http://www.david-vzw.be/",
+"c": [
+"institute"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "deframe",
+"u": "http://www.deframe.nl/",
+"c": [
+"studios"
+],
+"g": [
+"generative",
+"performance",
+"vj"
+],
+"k": "link",
+"d": "2017-12-13"
+},
+{
+"t": "Derivative touchdesigner",
+"u": "https://www.derivative.ca/",
+"c": [
+"software"
+],
+"g": [
+"node",
+"projection mapping",
+"visualisation"
+],
+"k": "link",
+"d": "2015-09-11"
+},
+{
+"t": "Design I/O",
+"u": "http://www.design-io.com/",
+"c": [
+"studios"
+],
+"g": [
+"installations",
+"interactive",
+"play"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "DIA",
+"u": "https://www.dia.studio/",
+"c": [
+"commercial",
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2018-06-21"
+},
+{
+"t": "Digital Creativity",
+"u": "http://www.tandfonline.com/loi/ndcr20#.VehaidOqqko",
+"c": [
+"journal"
+],
+"g": [
+"creativity",
+"digital",
+"journal",
+"phd",
+"publication",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "Dominic Wilcox",
+"u": "http://dominicwilcox.com/",
+"c": [
+"inspiration",
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2019-01-12"
+},
+{
+"t": "Don Havey",
+"u": "http://donhavey.com/",
+"c": [
+"studios"
+],
+"g": [
+"processing",
+"visualisation"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Electric objects",
+"u": "https://www.electricobjects.com/",
+"c": [
+"commercial"
+],
+"g": [
+"art",
+"digital",
+"frame"
+],
+"k": "link",
+"d": "2016-01-22"
+},
+{
+"t": "Emil Kozak",
+"u": "http://www.emilkozak.com/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Emily Gobeille",
+"u": "http://zanyparade.com/",
+"c": [
+"studios"
+],
+"g": [
+"illustration",
+"interactive",
+"screen"
+],
+"k": "link",
+"d": "2015-08-29"
+},
+{
+"t": "Eness",
+"u": "http://www.eness.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"projection"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Espaday Santa Cruz",
+"u": "http://www.espadaysantacruz.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"kinetic",
+"light"
+],
+"k": "link",
+"d": "2015-08-28"
+},
+{
+"t": "Evan Roth",
+"u": "http://blog.evan-roth.com/",
+"c": [
+"research"
+],
+"g": [
+"critical",
+"museum",
+"research through design"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "Everbright – hero design",
+"u": "http://www.thisiscolossal.com/2015/08/everbright-light-toy/",
+"c": [
+"installation"
+],
+"g": [
+"everbright",
+"light",
+"toy",
+"wall"
+],
+"k": "video",
+"d": "2015-10-13"
+},
+{
+"t": "experiments in motion",
+"u": "https://www.youtube.com/watch?v=FdRE8q5TBJ0",
+"c": [
+"research"
+],
+"g": [
+"genart",
+"history",
+"ibm",
+"old"
+],
+"k": "video",
+"d": "2016-05-10"
+},
+{
+"t": "Explained visually",
+"u": "http://setosa.io/ev/",
+"c": [
+"course",
+"schools"
+],
+"g": [
+"coding",
+"teaching",
+"tutorial",
+"visually"
+],
+"k": "link",
+"d": "2016-10-14"
+},
+{
+"t": "Eyebeam",
+"u": "http://www.eyebeam.org/",
+"c": [
+"funding",
+"institute"
+],
+"g": [
+"artists",
+"community",
+"expo",
+"funds"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "F.A.T. lab",
+"u": "http://www.fffff.at/",
+"c": [
+"studios"
+],
+"g": [
+"critical",
+"engaged",
+"research"
+],
+"k": "link",
+"d": "2015-08-29"
+},
+{
+"t": "Fab lab Maastricht",
+"u": "http://www.fablabmaastricht.nl/",
+"c": [
+"makerspaces"
+],
+"g": [
+"diy",
+"fab",
+"hacking",
+"makers"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Fabian Oefner",
+"u": "http://fabianoefner.com/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"generative",
+"photo"
+],
+"k": "link",
+"d": "2018-02-19"
+},
+{
+"t": "Fictiv",
+"u": "https://www.fictiv.com/",
+"c": [
+"software"
+],
+"g": [],
+"k": "link",
+"d": "2021-09-04"
+},
+{
+"t": "Floris.cc",
+"u": "https://pieterfloris.nl/",
+"c": [
+"shops"
+],
+"g": [
+"arduino",
+"electronics",
+"floris",
+"shop"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Fluid interfaces group MIT",
+"u": "https://vimeo.com/fluidinterfaces/videos",
+"c": [
+"inspiration",
+"studios",
+"theory"
+],
+"g": [
+"fluid",
+"interfaces",
+"MIT",
+"physical"
+],
+"k": "link",
+"d": "2015-12-08"
+},
+{
+"t": "fonds21 – kunst en cultuur",
+"u": "https://www.fonds21.nl/kunst-cultuur",
+"c": [
+"funding"
+],
+"g": [
+"art",
+"culture",
+"funding"
+],
+"k": "link",
+"d": "2015-09-02"
+},
+{
+"t": "FRAMED digital art frame",
+"u": "https://frm.fm/",
+"c": [
+"commercial"
+],
+"g": [
+"art",
+"digital",
+"frame"
+],
+"k": "link",
+"d": "2016-01-22"
+},
+{
+"t": "Fun programming",
+"u": "http://funprogramming.org/",
+"c": [
+"course",
+"software"
+],
+"g": [
+"course",
+"processing",
+"programming"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "Gaspar Battha",
+"u": "http://www.gasparbattha.com/",
+"c": [
+"studios"
+],
+"g": [
+"generative",
+"installation",
+"projection mapping"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Genart links",
+"u": "http://blog.hvidtfeldts.net/index.php/generative-art-links/",
+"c": [
+"inspiration"
+],
+"g": [
+"genart",
+"generative",
+"links",
+"repository"
+],
+"k": "link",
+"d": "2016-06-10"
+},
+{
+"t": "Generate me",
+"u": "https://generateme.wordpress.com/",
+"c": [
+"electronics"
+],
+"g": [
+"code",
+"generative",
+"noise",
+"processing",
+"random",
+"tutorial"
+],
+"k": "link",
+"d": "2016-10-31"
+},
+{
+"t": "Gephi",
+"u": "https://gephi.org/",
+"c": [
+"software"
+],
+"g": [
+"data visualisation",
+"graph",
+"open source",
+"statistics"
+],
+"k": "link",
+"d": "2015-09-11"
+},
+{
+"t": "Gergwerk",
+"u": "http://www.gergwerk.com/",
+"c": [
+"studios"
+],
+"g": [
+"experiments",
+"javascript",
+"web"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Ghosts with shit jobs",
+"u": "http://www.creativeapplications.net/reviews/ive-seen-the-future-i-cant-afford-it-jim-munroes-ghosts-with-shit-jobs/",
+"c": [
+"inspiration"
+],
+"g": [
+"fiction",
+"future"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Gildas Paubert",
+"u": "http://www.gildasp.fr/",
+"c": [
+"studios"
+],
+"g": [
+"experiments",
+"javascript",
+"web"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "gluon",
+"u": "http://gluon.be/",
+"c": [
+"funding"
+],
+"g": [
+"arts",
+"funding",
+"organization"
+],
+"k": "link",
+"d": "2015-09-02"
+},
+{
+"t": "Golan Levin",
+"u": "http://www.flong.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"speculative",
+"theory"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Good Night Lamp",
+"u": "https://www.kickstarter.com/projects/designswarm/good-night-lamp",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [],
+"k": "video",
+"d": "2018-05-24"
+},
+{
+"t": "Grayworld",
+"u": "http://greyworld.org/",
+"c": [
+"studios"
+],
+"g": [
+"play",
+"public",
+"urban"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Herwig Sherabon",
+"u": "https://scherabon.com/",
+"c": [
+"data visualization",
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Het nieuwe instituut",
+"u": "https://nieuweinstituut.nl/",
+"c": [
+"funding",
+"institute"
+],
+"g": [
+"activities",
+"programs",
+"residency"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Hydro74",
+"u": "http://hydro74.com/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Hype framework – Joshua Davis",
+"u": "http://www.hypeframework.org/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"framework",
+"generative art",
+"processing"
+],
+"k": "link",
+"d": "2015-08-17"
+},
+{
+"t": "Hypermedia and Multimedia",
+"u": "http://www.tandfonline.com/loi/tham20?open=21&repitition=0#vol_21",
+"c": [
+"journal"
+],
+"g": [
+"articles",
+"phd",
+"publication",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "Hypersonic",
+"u": "http://www.hypersonic.cc/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"museum",
+"storytelling"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "I forgot my phone",
+"u": "https://vimeo.com/73085316",
+"c": [
+"inspiration"
+],
+"g": [
+"negative",
+"philosophy",
+"phone",
+"theory"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Imal",
+"u": "https://legacy.imal.org/nl",
+"c": [
+"institute",
+"makerspaces"
+],
+"g": [
+"brussels",
+"makerspace",
+"think tank"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Inconvergent (Anders Hoff)",
+"u": "http://inconvergent.net/",
+"c": [
+"electronics",
+"studios"
+],
+"g": [
+"algorithmes",
+"code",
+"generative"
+],
+"k": "link",
+"d": "2016-10-31"
+},
+{
+"t": "Infogram",
+"u": "https://infogram.com/",
+"c": [
+"software"
+],
+"g": [
+"infographics",
+"online"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Institute of Positive Design",
+"u": "http://studiolab.ide.tudelft.nl/diopd/",
+"c": [
+"theory"
+],
+"g": [
+"philosophy",
+"positive computing",
+"theory"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "Interactive Architecture Lab",
+"u": "http://www.interactivearchitecture.org/",
+"c": [
+"studios"
+],
+"g": [
+"architecture",
+"interactive",
+"lab",
+"robotics",
+"soft"
+],
+"k": "link",
+"d": "2015-11-28"
+},
+{
+"t": "Interactive environments tudelft",
+"u": "http://studiolab.ide.tudelft.nl/ie/",
+"c": [
+"course"
+],
+"g": [
+"environments",
+"interactive",
+"physical",
+"play"
+],
+"k": "link",
+"d": "2016-01-06"
+},
+{
+"t": "International Journal of Arts and Technology",
+"u": "http://www.inderscience.com/jhome.php?jcode=ijart#about",
+"c": [
+"journal"
+],
+"g": [
+"articles",
+"journal",
+"phd",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "Intro to processing",
+"u": "http://introprocessing.blogspot.nl/",
+"c": [
+"course",
+"software"
+],
+"g": [
+"course",
+"intro",
+"processing"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "Inventables",
+"u": "https://www.inventables.com/",
+"c": [
+"makerspaces"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Ishac Bertran",
+"u": "http://www.ishback.com/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"objects",
+"speculative"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "ISO",
+"u": "https://isodesign.co.uk",
+"c": [
+"studios"
+],
+"g": [
+"digital",
+"experience",
+"installation",
+"interactive"
+],
+"k": "link",
+"d": "2018-02-21"
+},
+{
+"t": "ITP NYU",
+"u": "https://tisch.nyu.edu/itp",
+"c": [
+"schools"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Ivan Murit",
+"u": "http://ivan-murit.fr/",
+"c": [
+"studios"
+],
+"g": [
+"glitch",
+"installation",
+"web"
+],
+"k": "link",
+"d": "2016-01-13"
+},
+{
+"t": "James Bridle @ the conference 2013",
+"u": "https://www.youtube.com/watch?v=PNq0jZvctJE",
+"c": [
+"inspiration",
+"theory"
+],
+"g": [
+"conference",
+"james bridle",
+"philosophy",
+"talk",
+"theory"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Jasper van Loenen",
+"u": "https://jaspervanloenen.com/web-training-collar/",
+"c": [
+"studios"
+],
+"g": [
+"interaction",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Jeff Crouse",
+"u": "http://www.jeffish.com/",
+"c": [
+"studios"
+],
+"g": [
+"interactive installations",
+"museum"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "Jer Thorp (blprnt)",
+"u": "http://blog.blprnt.com/",
+"c": [
+"studios"
+],
+"g": [
+"data",
+"processing",
+"visualisation"
+],
+"k": "link",
+"d": "2015-12-18"
+},
+{
+"t": "Jerome Herr",
+"u": "http://www.jeromeherr.space/",
+"c": [
+"inspiration",
+"studios"
+],
+"g": [
+"animations",
+"generative art"
+],
+"k": "link",
+"d": "2015-08-17"
+},
+{
+"t": "Jerome Herr – programming graphics",
+"u": "https://www.skillshare.com/classes/design/Programming-Graphics-I-Introduction-to-Generative-Art/782118657/project-guide",
+"c": [
+"course"
+],
+"g": [
+"class",
+"processing",
+"skillshare"
+],
+"k": "link",
+"d": "2015-08-19"
+},
+{
+"t": "Joanie Lemercier",
+"u": "http://joanielemercier.com/",
+"c": [
+"studios"
+],
+"g": [
+"artist",
+"light",
+"projection",
+"triangles"
+],
+"k": "link",
+"d": "2015-11-28"
+},
+{
+"t": "Johny-five",
+"u": "http://johnny-five.io/",
+"c": [
+"software"
+],
+"g": [
+"framework",
+"IOT",
+"javascript",
+"node"
+],
+"k": "link",
+"d": "2015-09-23"
+},
+{
+"t": "Jonas Jongejan",
+"u": "http://www.halfdanj.dk/",
+"c": [
+"studios"
+],
+"g": [
+"projection mapping",
+"visuals"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Joshua davis",
+"u": "http://www.joshuadavis.com/",
+"c": [
+"inspiration",
+"studios"
+],
+"g": [
+"generative art",
+"illustrations",
+"processing"
+],
+"k": "link",
+"d": "2015-08-17"
+},
+{
+"t": "Journal of Aesthetics & Culture",
+"u": "http://www.aestheticsandculture.net/index.php/jac",
+"c": [
+"journal"
+],
+"g": [
+"aesthetics",
+"culture",
+"phd",
+"publication",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "Journey – Jenova Chen",
+"u": "https://www.youtube.com/watch?v=InevEqRGRHA",
+"c": [
+"game",
+"inspiration"
+],
+"g": [
+"art game",
+"open-ended",
+"virtual"
+],
+"k": "video",
+"d": "2015-08-17"
+},
+{
+"t": "Julapy",
+"u": "http://www.julapy.com/",
+"c": [
+"studios"
+],
+"g": [
+"games",
+"interactive",
+"mobile"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Justin Lui",
+"u": "http://www.justinlui.net/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"light"
+],
+"k": "link",
+"d": "2015-08-29"
+},
+{
+"t": "Justin Windle",
+"u": "http://www.soulwire.co.uk/",
+"c": [
+"studios"
+],
+"g": [
+"creative technology",
+"experiments",
+"javascript",
+"web art"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Kadenze",
+"u": "https://www.kadenze.com/",
+"c": [
+"course",
+"schools"
+],
+"g": [
+"course",
+"creative coding",
+"learning"
+],
+"k": "link",
+"d": "2016-06-24"
+},
+{
+"t": "Kasper Kamperman",
+"u": "http://www.kasperkamperman.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"museum"
+],
+"k": "link",
+"d": "2016-03-01"
+},
+{
+"t": "KASUGA",
+"u": "https://kasuga.is/",
+"c": [
+"studios"
+],
+"g": [
+"apps",
+"installation",
+"interactive"
+],
+"k": "link",
+"d": "2017-01-11"
+},
+{
+"t": "Kim Sehyun",
+"u": "http://kimsehyun.kr/",
+"c": [
+"studios"
+],
+"g": [
+"creative programming",
+"installation",
+"web"
+],
+"k": "link",
+"d": "2016-01-08"
+},
+{
+"t": "Kultur Design",
+"u": "http://www.kultur.design/",
+"c": [
+"studios"
+],
+"g": [
+"genart",
+"javascript",
+"p5js"
+],
+"k": "link",
+"d": "2017-02-08"
+},
+{
+"t": "Kyle Mcdonald",
+"u": "http://kylemcdonald.net/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"installation",
+"programming",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Lab 101",
+"u": "http://www.lab101.be/",
+"c": [
+"studios"
+],
+"g": [
+"games",
+"interactive installations"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Lab 212",
+"u": "http://www.lab212.org/",
+"c": [
+"studios"
+],
+"g": [
+"children",
+"installation",
+"interactive",
+"poetic"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Lab |||",
+"u": "http://interface.khm.de/",
+"c": [
+"institute"
+],
+"g": [
+"academy",
+"cologne",
+"experimental",
+"lab"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "LAB-EDS",
+"u": "http://www.lab-eds.org/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"library",
+"particles",
+"processing"
+],
+"k": "link",
+"d": "2016-06-02"
+},
+{
+"t": "Lab[au]",
+"u": "http://www.lab-au.com/",
+"c": [
+"studios"
+],
+"g": [
+"architecture",
+"interactive"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "Lauren Mccarthy",
+"u": "https://get-lauren.net/",
+"c": [
+"studios"
+],
+"g": [
+"coding",
+"p5js",
+"speculative"
+],
+"k": "link",
+"d": "2015-11-04"
+},
+{
+"t": "Learnable programming",
+"u": "http://worrydream.com/LearnableProgramming/",
+"c": [
+"course",
+"software"
+],
+"g": [
+"course",
+"processing",
+"programming"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "Learning Processing",
+"u": "http://learningprocessing.com/",
+"c": [
+"course",
+"electronics"
+],
+"g": [
+"course",
+"daniel shiffman",
+"learning",
+"processing"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "Leonardo – MIT press",
+"u": "http://www.mitpressjournals.org/loi/leon",
+"c": [
+"journal"
+],
+"g": [
+"articles",
+"MIT",
+"phd",
+"publication",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "Limbo – playdead",
+"u": "https://www.youtube.com/watch?v=dY_04KJw-jk",
+"c": [
+"game",
+"inspiration"
+],
+"g": [
+"dark",
+"side scrolling",
+"virtual"
+],
+"k": "video",
+"d": "2015-08-17"
+},
+{
+"t": "Line Segments – Kimchi and Chips",
+"u": "https://vimeo.com/90047240",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"animation",
+"light",
+"projection mapping"
+],
+"k": "video",
+"d": "2015-08-17"
+},
+{
+"t": "Luke Hespanhol",
+"u": "http://www.nanoluke.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"research"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Luke Sturgeon",
+"u": "http://lukesturgeon.co.uk/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"research through design",
+"systems"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "Magic book – Camille Scherrer",
+"u": "https://www.youtube.com/watch?v=Onr8d4Wfo6I",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"augmented reality",
+"book",
+"installation",
+"physical"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Magicstreet",
+"u": "http://www.magicstreet.be/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"shopping",
+"windows"
+],
+"k": "link",
+"d": "2017-10-06"
+},
+{
+"t": "Maker Pro",
+"u": "https://maker.pro/",
+"c": [
+"makerspaces"
+],
+"g": [
+"electronics",
+"fablab",
+"makerspace"
+],
+"k": "link",
+"d": "2018-03-02"
+},
+{
+"t": "Manfred Mohr",
+"u": "https://www.artsy.net/artist/manfred-mohr",
+"c": [
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2017-12-13"
+},
+{
+"t": "Marc Ignac",
+"u": "http://www.marcinignac.com/",
+"c": [
+"studios"
+],
+"g": [
+"data visualisation",
+"generative art",
+"technology"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "Marpl",
+"u": "https://www.marpi.studio/",
+"c": [
+"studios"
+],
+"g": [
+"design",
+"generative",
+"installation"
+],
+"k": "link",
+"d": "2017-12-13"
+},
+{
+"t": "Martin Brinkman",
+"u": "http://www.martin-brinkmann.de/index.html",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"design",
+"generative",
+"music",
+"programming",
+"sound"
+],
+"k": "link",
+"d": "2016-10-12"
+},
+{
+"t": "Mathew Skiff",
+"u": "http://www.ithew.com/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Matthias Oostrik",
+"u": "https://www.oostrik.net/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"open frameworks",
+"theatre"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Melting Memories (Refik Anadol)",
+"u": "http://refikanadol.com/works/melting-memories/",
+"c": [
+"data visualization",
+"installation"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Mercedes-Benz tweet fleet",
+"u": "https://www.youtube.com/watch?v=eX-iYHZ-Ug0&list=PLnAGePf18k_cPjWKfcRX5NzXmUSRYOton&index=1",
+"c": [
+"commercial",
+"inspiration"
+],
+"g": [
+"augmented reality",
+"commercial",
+"mercedes",
+"twitter"
+],
+"k": "video",
+"d": "2015-09-23"
+},
+{
+"t": "Meural digital art frame",
+"u": "http://meural.com/",
+"c": [
+"commercial"
+],
+"g": [
+"art",
+"digital",
+"frame"
+],
+"k": "link",
+"d": "2016-01-22"
+},
+{
+"t": "Mike Watt",
+"u": "https://www.mikewatt.org/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "mini fablab",
+"u": "http://www.minifablab.nl/",
+"c": [
+"makerspaces"
+],
+"g": [
+"fablab",
+"makerspace",
+"mini"
+],
+"k": "link",
+"d": "2015-12-18"
+},
+{
+"t": "Mix engineering",
+"u": "http://mix-engineering.com",
+"c": [
+"installation",
+"studios",
+"theory"
+],
+"g": [
+"installation",
+"research",
+"speculative"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "Moniker",
+"u": "http://studiomoniker.com/",
+"c": [
+"studios"
+],
+"g": [
+"internet",
+"museum",
+"research",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Moritz Stefaner",
+"u": "http://truth-and-beauty.net/",
+"c": [
+"studios"
+],
+"g": [
+"big data",
+"data stories",
+"data visualisation"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "Moves map in Processing",
+"u": "http://www.creativeapplications.net/processing/movesmapper-processing-sketch-for-rendering-location-and-activity-data-from-moves-app/",
+"c": [
+"electronics"
+],
+"g": [
+"gps",
+"ios",
+"moves",
+"nicholas felton",
+"processing",
+"tracking"
+],
+"k": "note",
+"d": "2015-08-30"
+},
+{
+"t": "MultiMedia, IEEE",
+"u": "http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=93",
+"c": [
+"journal"
+],
+"g": [
+"articles",
+"journal",
+"multimedia",
+"phd",
+"research"
+],
+"k": "link",
+"d": "2015-09-04"
+},
+{
+"t": "nanika",
+"u": "http://www.nanikawa.com/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"object",
+"products"
+],
+"k": "link",
+"d": "2016-02-19"
+},
+{
+"t": "NEEEU",
+"u": "https://neu.io/",
+"c": [
+"studios"
+],
+"g": [
+"design",
+"installation",
+"interaction",
+"speculative"
+],
+"k": "link",
+"d": "2017-05-03"
+},
+{
+"t": "Nervous system",
+"u": "http://www.n-e-r-v-o-u-s.com/",
+"c": [
+"studios"
+],
+"g": [
+"generative",
+"jewelery",
+"product"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Neuro productions",
+"u": "http://www.neuroproductions.be/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"projects",
+"software"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Nexus",
+"u": "http://www.nexusproductions.com/interactive-arts",
+"c": [
+"studios"
+],
+"g": [
+"commercial",
+"installations",
+"interactive art"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Nicolas Mendoza",
+"u": "http://www.neilmendoza.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"speculative"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "Niels Quisaba",
+"u": "http://www.digitaldelight.org/",
+"c": [
+"illustrators"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Niklas Roy",
+"u": "http://www.niklasroy.com/",
+"c": [
+"studios"
+],
+"g": [
+"code",
+"installation",
+"phyisical",
+"useless"
+],
+"k": "link",
+"d": "2017-12-11"
+},
+{
+"t": "NMY",
+"u": "https://www.nmy.de",
+"c": [
+"studios"
+],
+"g": [
+"experiences",
+"interactive",
+"spaces"
+],
+"k": "link",
+"d": "2017-01-29"
+},
+{
+"t": "Nocte",
+"u": "http://nocte.co.uk/",
+"c": [
+"studios"
+],
+"g": [
+"installations",
+"interactive",
+"light"
+],
+"k": "link",
+"d": "2015-11-11"
+},
+{
+"t": "Nodebox",
+"u": "https://www.nodebox.net/",
+"c": [
+"software"
+],
+"g": [
+"generative art",
+"node"
+],
+"k": "link",
+"d": "2015-08-17"
+},
+{
+"t": "Nymi",
+"u": "https://www.nymi.com/",
+"c": [
+"electronics",
+"product"
+],
+"g": [
+"bracelet",
+"identification",
+"privacy",
+"wearable"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "official Arduino website",
+"u": "http://www.arduino.cc",
+"c": [
+"software"
+],
+"g": [
+"arduino",
+"download",
+"electronics"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "official Processing website",
+"u": "http://www.processing.org",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"download",
+"processing"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "Onformative",
+"u": "http://www.onformative.com/",
+"c": [
+"studios"
+],
+"g": [
+"design",
+"generative",
+"installations",
+"screens"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Open Frameworks",
+"u": "http://www.openframeworks.cc/",
+"c": [
+"software"
+],
+"g": [
+"creative technology",
+"open frameworks",
+"software"
+],
+"k": "link",
+"d": "2015-11-04"
+},
+{
+"t": "Pablo Garcia",
+"u": "http://pablogarcia.org/projects",
+"c": [
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "painting with sound",
+"u": "https://gumroad.com/joshuadavis",
+"c": [
+"course"
+],
+"g": [
+"code",
+"hype",
+"joshua davis",
+"sound reactive"
+],
+"k": "link",
+"d": "2015-09-02"
+},
+{
+"t": "Patricio Gonzalez Vivo",
+"u": "http://patriciogonzalezvivo.com/",
+"c": [
+"studios"
+],
+"g": [
+"online",
+"shaders",
+"smart citizenship",
+"web"
+],
+"k": "link",
+"d": "2016-02-19"
+},
+{
+"t": "Patrik Huebner",
+"u": "http://www.patrik-huebner.com/",
+"c": [
+"studios"
+],
+"g": [
+"generative art",
+"systems",
+"visual"
+],
+"k": "link",
+"d": "2015-10-25"
+},
+{
+"t": "Pe lang",
+"u": "http://www.pelang.ch/works.html",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"museum",
+"physical"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "Peter Struycken",
+"u": "http://www.pstruycken.nl/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"computer",
+"generative",
+"history"
+],
+"k": "link",
+"d": "2016-02-25"
+},
+{
+"t": "Physical visualizations",
+"u": "http://dataphys.org/list/",
+"c": [
+"data visualization"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Playing with Pigs",
+"u": "http://www.playingwithpigs.nl/",
+"c": [
+"installation"
+],
+"g": [],
+"k": "video",
+"d": "2018-05-24"
+},
+{
+"t": "Playmodes",
+"u": "http://playmodes.com/web/",
+"c": [
+"studios"
+],
+"g": [
+"creative code",
+"fun",
+"installation",
+"music"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "Pneuduino",
+"u": "http://pneuduino.org/",
+"c": [
+"electronics"
+],
+"g": [
+"arduino",
+"soft robotics",
+"technology"
+],
+"k": "link",
+"d": "2016-02-04"
+},
+{
+"t": "Positive computing website",
+"u": "http://www.positivecomputing.org/",
+"c": [
+"theory"
+],
+"g": [
+"philosophy",
+"positive computing",
+"theory"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "Post Spectacular workshop",
+"u": "https://github.com/learn-postspectacular/sac-workshop-2014",
+"c": [
+"course"
+],
+"g": [
+"coding",
+"iteration",
+"post spectacular",
+"processing"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "printing code",
+"u": "http://printingcode.runemadsen.com/",
+"c": [
+"course"
+],
+"g": [
+"code",
+"generative art",
+"print",
+"svg",
+"vector"
+],
+"k": "link",
+"d": "2015-12-23"
+},
+{
+"t": "Processing GLSL filters",
+"u": "https://github.com/SableRaf/Filters4Processing",
+"c": [
+"software"
+],
+"g": [
+"filters",
+"glsl",
+"processing"
+],
+"k": "note",
+"d": "2016-06-02"
+},
+{
+"t": "Pure data",
+"u": "http://puredata.info/",
+"c": [
+"software"
+],
+"g": [
+"audio",
+"interactive",
+"node",
+"software"
+],
+"k": "link",
+"d": "2015-09-11"
+},
+{
+"t": "random studio",
+"u": "http://random.nu/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"code",
+"design",
+"installation",
+"netherlands"
+],
+"k": "link",
+"d": "2017-05-14"
+},
+{
+"t": "Raphael de Courville",
+"u": "http://cargocollective.com/raphaeldecourville",
+"c": [
+"studios"
+],
+"g": [
+"art+com",
+"explore",
+"installations",
+"interactive"
+],
+"k": "link",
+"d": "2017-01-10"
+},
+{
+"t": "Refik Anadol",
+"u": "http://www.refikanadol.com/",
+"c": [
+"studios"
+],
+"g": [
+"generative art",
+"light",
+"projection mapping",
+"public space"
+],
+"k": "link",
+"d": "2016-04-14"
+},
+{
+"t": "Revel: programming the senses",
+"u": "https://www.youtube.com/watch?v=L7DGq8SddEQ",
+"c": [
+"electronics"
+],
+"g": [
+"electronics",
+"interface",
+"poupyrev",
+"technology"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Robb Godshaw",
+"u": "http://www.robb.cc/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"sculptures",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Robert Seidel",
+"u": "http://www.robertseidel.com/",
+"c": [
+"studios"
+],
+"g": [
+"3d",
+"generative",
+"installation"
+],
+"k": "link",
+"d": "2016-02-18"
+},
+{
+"t": "Romain Tardy",
+"u": "http://www.romaintardy.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"light",
+"public space"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "Roman Grasy",
+"u": "http://www.romangrasy.de/",
+"c": [
+"studios"
+],
+"g": [
+"interaction design",
+"interfaces",
+"prototyping"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Rune Madsen",
+"u": "http://www.runemadsen.com/",
+"c": [
+"studios"
+],
+"g": [
+"code",
+"installation",
+"processing"
+],
+"k": "link",
+"d": "2015-12-22"
+},
+{
+"t": "Rune.js",
+"u": "http://runemadsen.github.io/rune.js/",
+"c": [
+"software"
+],
+"g": [
+"generative",
+"js",
+"svg",
+"vector"
+],
+"k": "link",
+"d": "2015-12-23"
+},
+{
+"t": "School for poetic computation",
+"u": "http://sfpc.io/",
+"c": [
+"course"
+],
+"g": [
+"computation",
+"education",
+"poetic",
+"zach lieberman"
+],
+"k": "link",
+"d": "2016-01-06"
+},
+{
+"t": "Seb Lee Delisle",
+"u": "https://seblee.me/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"game",
+"installation",
+"javascript"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Seeing theory",
+"u": "http://students.brown.edu/seeing-theory/",
+"c": [
+"course",
+"theory"
+],
+"g": [
+"data",
+"interactive",
+"statistics",
+"visualization",
+"web"
+],
+"k": "link",
+"d": "2017-03-08"
+},
+{
+"t": "Setosa",
+"u": "http://setosa.io",
+"c": [
+"studios"
+],
+"g": [
+"code",
+"data visualisation",
+"javascript"
+],
+"k": "link",
+"d": "2016-10-14"
+},
+{
+"t": "Simogo",
+"u": "http://www.simogo.com/",
+"c": [
+"studios"
+],
+"g": [
+"app",
+"art game",
+"mobile",
+"narrative",
+"storytelling"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Simon Heijdens",
+"u": "http://www.simonheijdens.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive"
+],
+"k": "link",
+"d": "2015-11-04"
+},
+{
+"t": "Simulation and nature in design",
+"u": "http://n-e-r-v-o-u-s.com/education/",
+"c": [
+"electronics",
+"software"
+],
+"g": [
+"course",
+"learning",
+"processing",
+"teaching"
+],
+"k": "link",
+"d": "2016-03-22"
+},
+{
+"t": "Sitraka",
+"u": "http://sitraka.co.uk/",
+"c": [
+"studios"
+],
+"g": [
+"experimental",
+"interactive",
+"research through design"
+],
+"k": "link",
+"d": "2015-08-23"
+},
+{
+"t": "Small design firm",
+"u": "http://smalldesignfirm.com/",
+"c": [
+"studios"
+],
+"g": [
+"design",
+"displays",
+"information",
+"museum",
+"public"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Starfield – LAB 212",
+"u": "https://vimeo.com/36892768",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"intuitive",
+"lab212",
+"physical",
+"swing"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "State studio",
+"u": "https://state-studio.com/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"exhibition",
+"installation",
+"technology"
+],
+"k": "link",
+"d": "2018-10-10"
+},
+{
+"t": "Stichting Art and Technology",
+"u": "http://violavirus.nl/index.html",
+"c": [
+"institute"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Stimuleringsfonds (NL)",
+"u": "http://stimuleringsfonds.nl/",
+"c": [
+"funding"
+],
+"g": [
+"arts",
+"funding",
+"grants",
+"money"
+],
+"k": "link",
+"d": "2015-09-02"
+},
+{
+"t": "Strangely familiar",
+"u": "http://wiring.org.co/exhibition/images/book01.pdf",
+"c": [
+"research",
+"theory"
+],
+"g": [
+"interaction",
+"interface",
+"products",
+"technology"
+],
+"k": "link",
+"d": "2016-03-23"
+},
+{
+"t": "Strukt",
+"u": "http://www.strukt.com/",
+"c": [
+"studios"
+],
+"g": [
+"exhibition",
+"installation",
+"museum"
+],
+"k": "link",
+"d": "2015-08-29"
+},
+{
+"t": "studio Drift",
+"u": "http://www.studiodrift.com/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"kinetic",
+"sculptures"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "studio NAND",
+"u": "http://www.nand.io/",
+"c": [
+"studios"
+],
+"g": [
+"interactions",
+"objects",
+"society",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Synn labs",
+"u": "http://syynlabs.com/",
+"c": [
+"studios"
+],
+"g": [
+"goldberg",
+"installations",
+"mechanical"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Tactical Technology Collective",
+"u": "https://tacticaltech.org/",
+"c": [
+"inspiration",
+"research"
+],
+"g": [
+"activism",
+"essays",
+"technology"
+],
+"k": "link",
+"d": "2016-11-10"
+},
+{
+"t": "Technology will save us",
+"u": "https://www.techwillsaveus.com/",
+"c": [
+"electronics",
+"product"
+],
+"g": [
+"arduino",
+"build",
+"diy",
+"electronics",
+"kids",
+"kits"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Teenage Engineering",
+"u": "https://teenage.engineering/",
+"c": [
+"product",
+"studios"
+],
+"g": [
+"electronic",
+"midi",
+"music"
+],
+"k": "link",
+"d": "2015-09-08"
+},
+{
+"t": "The artist and the others",
+"u": "http://www.theartistandtheothers.nl/",
+"c": [
+"institute"
+],
+"g": [
+"artists",
+"expo",
+"knowledge",
+"share",
+"space"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Three.js",
+"u": "http://threejs.org/",
+"c": [
+"software"
+],
+"g": [
+"3d",
+"geometry",
+"javascript",
+"online",
+"visualisation"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Théoriz",
+"u": "http://www.theoriz.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"interactive",
+"processing",
+"urban"
+],
+"k": "link",
+"d": "2016-03-02"
+},
+{
+"t": "Timelab Gent",
+"u": "http://www.timelab.org/",
+"c": [
+"makerspaces"
+],
+"g": [
+"diy",
+"fab",
+"makers",
+"prototyping"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Timo Arnall",
+"u": "http://www.elasticspace.com/",
+"c": [
+"studios"
+],
+"g": [
+"installation",
+"research",
+"speculative"
+],
+"k": "link",
+"d": "2015-09-03"
+},
+{
+"t": "tinytronics",
+"u": "https://www.tinytronics.nl/",
+"c": [
+"shops"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Touché – Disney Research",
+"u": "https://www.youtube.com/watch?v=E4tYpXVTjxA",
+"c": [
+"electronics",
+"inspiration"
+],
+"g": [
+"electronics",
+"interface",
+"poupyrev",
+"touch"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Trapped in suburbia",
+"u": "http://www.trappedinsuburbia.com/",
+"c": [
+"studios"
+],
+"g": [
+"experience design",
+"graphic design"
+],
+"k": "link",
+"d": "2015-08-19"
+},
+{
+"t": "Travis Kirton",
+"u": "http://www.postfl.com/",
+"c": [
+"studios"
+],
+"g": [
+"interactive",
+"objects"
+],
+"k": "link",
+"d": "2016-04-16"
+},
+{
+"t": "ultra low res",
+"u": "https://jakobmarsico.com/",
+"c": [
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2019-09-25"
+},
+{
+"t": "Universal Everything",
+"u": "http://www.universaleverything.com/",
+"c": [
+"installation",
+"studios"
+],
+"g": [
+"design",
+"interactive installation",
+"projection mapping"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "Urban prototyping",
+"u": "https://grayarea.org/initiative/urban-prototyping/",
+"c": [
+"inspiration"
+],
+"g": [
+"installation",
+"philosophy",
+"prototyping",
+"public space",
+"urban"
+],
+"k": "link",
+"d": "2015-08-16"
+},
+{
+"t": "vanallesenmeer",
+"u": "https://www.vanallesenmeer.nl/",
+"c": [
+"shops"
+],
+"g": [],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Vera van de Seyp",
+"u": "https://veravandeseyp.com",
+"c": [
+"studios"
+],
+"g": [],
+"k": "link",
+"d": "2019-10-16"
+},
+{
+"t": "Visual projection tools",
+"u": "https://hcgilje.wordpress.com/vpt/",
+"c": [
+"software"
+],
+"g": [
+"projection mapping",
+"software",
+"tool"
+],
+"k": "link",
+"d": "2015-10-13"
+},
+{
+"t": "Void warranties Antwerp",
+"u": "http://we.voidwarranties.be/",
+"c": [
+"makerspaces"
+],
+"g": [
+"antwerp",
+"diy",
+"electronics",
+"hackspace",
+"prototyping"
+],
+"k": "link",
+"d": "2015-09-05"
+},
+{
+"t": "Vormplus",
+"u": "http://vormplus.be/",
+"c": [
+"studios"
+],
+"g": [
+"blog",
+"creative technology",
+"daily"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "VRT Innovatie",
+"u": "http://innovatie.vrt.be/",
+"c": [
+"institute"
+],
+"g": [
+"innovation",
+"research",
+"television"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Vtol",
+"u": "http://vtol.cc/",
+"c": [
+"studios"
+],
+"g": [
+"design",
+"research",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "VVVV",
+"u": "http://vvvv.org/",
+"c": [
+"software"
+],
+"g": [
+"interactive",
+"projection mapping",
+"video"
+],
+"k": "link",
+"d": "2015-09-11"
+},
+{
+"t": "Waag society",
+"u": "http://waag.org/nl",
+"c": [
+"institute",
+"research"
+],
+"g": [
+"research through design",
+"speculative"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "WBLUT",
+"u": "https://winterbloed.be/",
+"c": [
+"electronics",
+"studios"
+],
+"g": [
+"art",
+"generative",
+"he",
+"mesh",
+"processing"
+],
+"k": "link",
+"d": "2017-02-01"
+},
+{
+"t": "We work we play",
+"u": "http://www.weworkweplay.com/",
+"c": [
+"studios"
+],
+"g": [
+"experiments",
+"online",
+"web"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Webster Processing course",
+"u": "https://www.youtube.com/channel/UCxio_44XxZie52FGDrL-aCg/videos",
+"c": [
+"course",
+"software"
+],
+"g": [
+"coding",
+"course",
+"dane webster",
+"processing"
+],
+"k": "link",
+"d": "2015-11-19"
+},
+{
+"t": "Whitevoid",
+"u": "http://www.whitevoid.com/",
+"c": [
+"studios"
+],
+"g": [
+"installations",
+"interactive",
+"kinetic",
+"physical"
+],
+"k": "link",
+"d": "2015-08-27"
+},
+{
+"t": "Who designs your life ?",
+"u": "https://www.bof.nl/2015/06/26/demystifying-the-algorithm-who-designs-your-life/?utm_content=buffer42956&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer",
+"c": [
+"theory"
+],
+"g": [
+"algorithms",
+"journalism",
+"scenarios"
+],
+"k": "link",
+"d": "2015-09-23"
+},
+{
+"t": "Written in the stars – AKQA",
+"u": "https://www.youtube.com/watch?v=pY1Wlyqcdsk",
+"c": [
+"inspiration",
+"product"
+],
+"g": [
+"app",
+"telepresence"
+],
+"k": "video",
+"d": "2015-08-16"
+},
+{
+"t": "Yes Yes No",
+"u": "http://www.yesyesno.com/",
+"c": [
+"studios"
+],
+"g": [
+"architecture",
+"installations",
+"projection mapping",
+"urban"
+],
+"k": "link",
+"d": "2015-08-29"
+},
+{
+"t": "Yuri Suzuki",
+"u": "http://yurisuzuki.com/",
+"c": [
+"studios"
+],
+"g": [
+"art",
+"artist",
+"installation",
+"sound"
+],
+"k": "link",
+"d": "2016-02-19"
+},
+{
+"t": "Zach Gage",
+"u": "http://www.stfj.net/",
+"c": [
+"installation",
+"studios"
+],
+"g": [
+"conceptual",
+"speculative",
+"systems"
+],
+"k": "link",
+"d": "2015-08-24"
+},
+{
+"t": "Zach Lieberman",
+"u": "http://www.thesystemis.com/",
+"c": [
+"studios"
+],
+"g": [
+"augmented",
+"installation",
+"interaction"
+],
+"k": "link",
+"d": "2015-08-26"
+},
+{
+"t": "Zimoun : sculpting sounds",
+"u": "https://www.youtube.com/watch?v=-hWr3Idbtn0&playnext=1&list=PLCD04E0EC72E796EA&feature=results_main",
+"c": [
+"inspiration",
+"installation"
+],
+"g": [
+"audio",
+"installation",
+"physical"
+],
+"k": "video",
+"d": "2015-08-16"
+}
+]
