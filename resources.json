@@ -1,6 +1,6 @@
 [
 {
-"t": "3D hubs",
+"t": "Protolabs Network",
 "u": "https://www.hubs.com/",
 "c": [
 "makerspaces"
@@ -8,7 +8,8 @@
 "g": [
 "3D printing",
 "directory",
-"hubs"
+"hubs",
+"3D hubs"
 ],
 "k": "link",
 "d": "2015-09-05"
@@ -72,20 +73,6 @@
 "d": "2015-09-05"
 },
 {
-"t": "ACT lighting design",
-"u": "https://www.actlightingdesign.com/",
-"c": [
-"studios"
-],
-"g": [
-"architecture",
-"design",
-"lighting"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "After the flood",
 "u": "http://aftertheflood.co/",
 "c": [
@@ -111,16 +98,6 @@
 ],
 "k": "link",
 "d": "2015-08-27"
-},
-{
-"t": "Alberto Seveso",
-"u": "https://www.behance.net/indiffidentphs/",
-"c": [
-"illustrators"
-],
-"g": [],
-"k": "link",
-"d": "2018-05-24"
 },
 {
 "t": "Apparation – Klaus Obermaier",
@@ -242,21 +219,6 @@
 "d": "2015-09-23"
 },
 {
-"t": "Axoloti",
-"u": "http://www.axoloti.com/",
-"c": [
-"electronics",
-"software"
-],
-"g": [
-"electronics",
-"generative",
-"music"
-],
-"k": "link",
-"d": "2016-01-18"
-},
-{
 "t": "Bartholomäus Traubeck",
 "u": "http://www.traubeck.com/",
 "c": [
@@ -283,21 +245,6 @@
 ],
 "k": "link",
 "d": "2015-08-17"
-},
-{
-"t": "Beatrice Lartigue",
-"u": "http://epure.it/",
-"c": [
-"studios"
-],
-"g": [
-"graphic",
-"installation",
-"lab212",
-"urban"
-],
-"k": "link",
-"d": "2015-09-11"
 },
 {
 "t": "Beautiful programming",
@@ -341,20 +288,6 @@
 "d": "2018-05-24"
 },
 {
-"t": "Bits and parts",
-"u": "https://www.bitsandparts.eu/Home/c1",
-"c": [
-"shops"
-],
-"g": [
-"arduino",
-"electronics",
-"shop"
-],
-"k": "link",
-"d": "2018-05-24"
-},
-{
 "t": "Book of shaders",
 "u": "https://thebookofshaders.com/",
 "c": [
@@ -367,22 +300,6 @@
 ],
 "k": "link",
 "d": "2016-11-10"
-},
-{
-"t": "Branch out – converstation with a stranger",
-"u": "http://itp.nyu.edu/~tlc345/blog/branch-out-start-a-conversation-with-a-stranger/",
-"c": [
-"inspiration",
-"installation"
-],
-"g": [
-"installation",
-"physicial",
-"public",
-"social"
-],
-"k": "link",
-"d": "2015-08-16"
 },
 {
 "t": "Breakout js",
@@ -420,34 +337,6 @@
 ],
 "k": "link",
 "d": "2015-12-03"
-},
-{
-"t": "C4 ios",
-"u": "http://c4ios.com/",
-"c": [
-"electronics"
-],
-"g": [
-"C4",
-"code",
-"creatively",
-"ios"
-],
-"k": "link",
-"d": "2016-03-23"
-},
-{
-"t": "checksum5",
-"u": "http://www.checksum5.com/",
-"c": [
-"studios"
-],
-"g": [
-"installation",
-"vvvv"
-],
-"k": "link",
-"d": "2015-08-26"
 },
 {
 "t": "Chris Milk",
@@ -565,7 +454,7 @@
 },
 {
 "t": "Corneel Cannaerts",
-"u": "http://www.cannaerts.cc/",
+"u": "https://cargocollective.com/corneelcannaerts",
 "c": [
 "studios"
 ],
@@ -645,20 +534,6 @@
 "d": "2015-09-08"
 },
 {
-"t": "Culture crew",
-"u": "http://www.culturecrew.be/",
-"c": [
-"studios"
-],
-"g": [
-"assistance",
-"consulting",
-"service"
-],
-"k": "link",
-"d": "2015-08-23"
-},
-{
 "t": "D3.js",
 "u": "http://d3js.org/",
 "c": [
@@ -689,22 +564,6 @@
 "d": "2016-11-28"
 },
 {
-"t": "Darsha Hewitt",
-"u": "http://www.darsha.org/",
-"c": [
-"research",
-"studios",
-"theory"
-],
-"g": [
-"domestic home",
-"installation art",
-"research"
-],
-"k": "link",
-"d": "2016-04-14"
-},
-{
 "t": "Data vis Berlin",
 "u": "https://datavis.berlin/",
 "c": [
@@ -718,16 +577,6 @@
 ],
 "k": "link",
 "d": "2018-10-10"
-},
-{
-"t": "DAVID (kunst x zorg)",
-"u": "http://www.david-vzw.be/",
-"c": [
-"institute"
-],
-"g": [],
-"k": "link",
-"d": "2018-05-24"
 },
 {
 "t": "deframe",
@@ -824,20 +673,6 @@
 "d": "2015-08-27"
 },
 {
-"t": "Electric objects",
-"u": "https://www.electricobjects.com/",
-"c": [
-"commercial"
-],
-"g": [
-"art",
-"digital",
-"frame"
-],
-"k": "link",
-"d": "2016-01-22"
-},
-{
 "t": "Emil Kozak",
 "u": "http://www.emilkozak.com/",
 "c": [
@@ -888,20 +723,6 @@
 ],
 "k": "link",
 "d": "2015-08-28"
-},
-{
-"t": "Evan Roth",
-"u": "http://blog.evan-roth.com/",
-"c": [
-"research"
-],
-"g": [
-"critical",
-"museum",
-"research through design"
-],
-"k": "link",
-"d": "2015-08-23"
 },
 {
 "t": "Everbright – hero design",
