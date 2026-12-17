@@ -549,21 +549,6 @@
 "d": "2015-09-05"
 },
 {
-"t": "Daily tous les jours",
-"u": "http://www.dailytouslesjours.com/",
-"c": [
-"studios"
-],
-"g": [
-"installation",
-"interactive",
-"public",
-"space"
-],
-"k": "link",
-"d": "2016-11-28"
-},
-{
 "t": "Data vis Berlin",
 "u": "https://datavis.berlin/",
 "c": [
@@ -1240,21 +1225,6 @@
 "d": "2015-11-28"
 },
 {
-"t": "Interactive environments tudelft",
-"u": "http://studiolab.ide.tudelft.nl/ie/",
-"c": [
-"course"
-],
-"g": [
-"environments",
-"interactive",
-"physical",
-"play"
-],
-"k": "link",
-"d": "2016-01-06"
-},
-{
 "t": "International Journal of Arts and Technology",
 "u": "http://www.inderscience.com/jhome.php?jcode=ijart#about",
 "c": [
@@ -1463,19 +1433,6 @@
 "d": "2015-09-23"
 },
 {
-"t": "Jonas Jongejan",
-"u": "http://www.halfdanj.dk/",
-"c": [
-"studios"
-],
-"g": [
-"projection mapping",
-"visuals"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "Joshua davis",
 "u": "http://www.joshuadavis.com/",
 "c": [
@@ -1520,20 +1477,6 @@
 ],
 "k": "video",
 "d": "2015-08-17"
-},
-{
-"t": "Julapy",
-"u": "http://www.julapy.com/",
-"c": [
-"studios"
-],
-"g": [
-"games",
-"interactive",
-"mobile"
-],
-"k": "link",
-"d": "2015-08-27"
 },
 {
 "t": "Justin Lui",
@@ -1606,34 +1549,6 @@
 ],
 "k": "link",
 "d": "2017-01-11"
-},
-{
-"t": "Kim Sehyun",
-"u": "http://kimsehyun.kr/",
-"c": [
-"studios"
-],
-"g": [
-"creative programming",
-"installation",
-"web"
-],
-"k": "link",
-"d": "2016-01-08"
-},
-{
-"t": "Kultur Design",
-"u": "http://www.kultur.design/",
-"c": [
-"studios"
-],
-"g": [
-"genart",
-"javascript",
-"p5js"
-],
-"k": "link",
-"d": "2017-02-08"
 },
 {
 "t": "Kyle Mcdonald",
@@ -1813,20 +1728,6 @@
 "d": "2015-08-17"
 },
 {
-"t": "Luke Hespanhol",
-"u": "http://www.nanoluke.com/",
-"c": [
-"studios"
-],
-"g": [
-"installation",
-"interactive",
-"research"
-],
-"k": "link",
-"d": "2015-08-26"
-},
-{
 "t": "Luke Sturgeon",
 "u": "http://lukesturgeon.co.uk/",
 "c": [
@@ -1839,22 +1740,6 @@
 ],
 "k": "link",
 "d": "2015-08-23"
-},
-{
-"t": "Magic book – Camille Scherrer",
-"u": "https://www.youtube.com/watch?v=Onr8d4Wfo6I",
-"c": [
-"inspiration",
-"installation"
-],
-"g": [
-"augmented reality",
-"book",
-"installation",
-"physical"
-],
-"k": "video",
-"d": "2015-08-16"
 },
 {
 "t": "Magicstreet",
@@ -1941,16 +1826,6 @@
 "d": "2016-10-12"
 },
 {
-"t": "Mathew Skiff",
-"u": "http://www.ithew.com/",
-"c": [
-"illustrators"
-],
-"g": [],
-"k": "link",
-"d": "2018-05-24"
-},
-{
 "t": "Matthias Oostrik",
 "u": "https://www.oostrik.net/",
 "c": [
@@ -1990,20 +1865,6 @@
 ],
 "k": "video",
 "d": "2015-09-23"
-},
-{
-"t": "Meural digital art frame",
-"u": "http://meural.com/",
-"c": [
-"commercial"
-],
-"g": [
-"art",
-"digital",
-"frame"
-],
-"k": "link",
-"d": "2016-01-22"
 },
 {
 "t": "Mike Watt",
@@ -2165,20 +2026,6 @@
 "d": "2015-08-27"
 },
 {
-"t": "Nexus",
-"u": "http://www.nexusproductions.com/interactive-arts",
-"c": [
-"studios"
-],
-"g": [
-"commercial",
-"installations",
-"interactive art"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "Nicolas Mendoza",
 "u": "http://www.neilmendoza.com/",
 "c": [
@@ -2190,16 +2037,6 @@
 ],
 "k": "link",
 "d": "2016-04-14"
-},
-{
-"t": "Niels Quisaba",
-"u": "http://www.digitaldelight.org/",
-"c": [
-"illustrators"
-],
-"g": [],
-"k": "link",
-"d": "2018-05-24"
 },
 {
 "t": "Niklas Roy",
@@ -2423,31 +2260,6 @@
 "g": [],
 "k": "link",
 "d": "2018-05-24"
-},
-{
-"t": "Playing with Pigs",
-"u": "http://www.playingwithpigs.nl/",
-"c": [
-"installation"
-],
-"g": [],
-"k": "video",
-"d": "2018-05-24"
-},
-{
-"t": "Playmodes",
-"u": "http://playmodes.com/web/",
-"c": [
-"studios"
-],
-"g": [
-"creative code",
-"fun",
-"installation",
-"music"
-],
-"k": "link",
-"d": "2016-04-14"
 },
 {
 "t": "Pneuduino",
@@ -2715,23 +2527,6 @@
 "d": "2015-08-27"
 },
 {
-"t": "Seeing theory",
-"u": "http://students.brown.edu/seeing-theory/",
-"c": [
-"course",
-"theory"
-],
-"g": [
-"data",
-"interactive",
-"statistics",
-"visualization",
-"web"
-],
-"k": "link",
-"d": "2017-03-08"
-},
-{
 "t": "Setosa",
 "u": "http://setosa.io",
 "c": [
@@ -2936,20 +2731,6 @@
 "d": "2015-08-27"
 },
 {
-"t": "Synn labs",
-"u": "http://syynlabs.com/",
-"c": [
-"studios"
-],
-"g": [
-"goldberg",
-"installations",
-"mechanical"
-],
-"k": "link",
-"d": "2015-08-26"
-},
-{
 "t": "Tactical Technology Collective",
 "u": "https://tacticaltech.org/",
 "c": [
@@ -2965,24 +2746,6 @@
 "d": "2016-11-10"
 },
 {
-"t": "Technology will save us",
-"u": "https://www.techwillsaveus.com/",
-"c": [
-"electronics",
-"product"
-],
-"g": [
-"arduino",
-"build",
-"diy",
-"electronics",
-"kids",
-"kits"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "Teenage Engineering",
 "u": "https://teenage.engineering/",
 "c": [
@@ -2996,22 +2759,6 @@
 ],
 "k": "link",
 "d": "2015-09-08"
-},
-{
-"t": "The artist and the others",
-"u": "http://www.theartistandtheothers.nl/",
-"c": [
-"institute"
-],
-"g": [
-"artists",
-"expo",
-"knowledge",
-"share",
-"space"
-],
-"k": "link",
-"d": "2015-08-27"
 },
 {
 "t": "Three.js",
@@ -3231,20 +2978,6 @@
 "d": "2015-08-27"
 },
 {
-"t": "VRT Innovatie",
-"u": "http://innovatie.vrt.be/",
-"c": [
-"institute"
-],
-"g": [
-"innovation",
-"research",
-"television"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "Vtol",
 "u": "http://vtol.cc/",
 "c": [
@@ -3304,20 +3037,6 @@
 "d": "2017-02-01"
 },
 {
-"t": "We work we play",
-"u": "http://www.weworkweplay.com/",
-"c": [
-"studios"
-],
-"g": [
-"experiments",
-"online",
-"web"
-],
-"k": "link",
-"d": "2015-08-27"
-},
-{
 "t": "Webster Processing course",
 "u": "https://www.youtube.com/channel/UCxio_44XxZie52FGDrL-aCg/videos",
 "c": [
@@ -3361,20 +3080,6 @@
 ],
 "k": "link",
 "d": "2015-09-23"
-},
-{
-"t": "Written in the stars – AKQA",
-"u": "https://www.youtube.com/watch?v=pY1Wlyqcdsk",
-"c": [
-"inspiration",
-"product"
-],
-"g": [
-"app",
-"telepresence"
-],
-"k": "video",
-"d": "2015-08-16"
 },
 {
 "t": "Yes Yes No",
@@ -3422,32 +3127,16 @@
 "d": "2015-08-24"
 },
 {
-"t": "Zach Lieberman",
-"u": "http://www.thesystemis.com/",
+"t": "Creative intelligence",
+"u": "https://www.youtube.com/watch?v=pBFKZclc6Qw",
 "c": [
-"studios"
+"inspiration"
 ],
 "g": [
-"augmented",
-"installation",
-"interaction"
-],
-"k": "link",
-"d": "2015-08-26"
-},
-{
-"t": "Zimoun : sculpting sounds",
-"u": "https://www.youtube.com/watch?v=-hWr3Idbtn0&playnext=1&list=PLCD04E0EC72E796EA&feature=results_main",
-"c": [
-"inspiration",
-"installation"
-],
-"g": [
-"audio",
-"installation",
-"physical"
+"creativity",
+"intelligence"
 ],
 "k": "video",
-"d": "2015-08-16"
+"d": "2026-12-17"
 }
 ]
