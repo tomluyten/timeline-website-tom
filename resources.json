@@ -3169,5 +3169,1693 @@
 ],
 "k": "link",
 "d": "2024-10-26"
+},
+{
+"t": "Product Hunt",
+"u": "https://www.producthunt.com/",
+"c": [
+"blogs"
+],
+"g": [
+"art",
+"electronics"
+],
+"k": "link",
+"d": "2016-11-07"
+},
+{
+"t": "Hack a Day",
+"u": "http://hackaday.com/",
+"c": [
+"blogs"
+],
+"g": [
+"art",
+"electronics"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "we make money not art",
+"u": "http://we-make-money-not-art.com/",
+"c": [
+"blogs"
+],
+"g": [
+"art",
+"electronics"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "DIGICULT",
+"u": "http://digicult.it/",
+"c": [
+"blogs"
+],
+"g": [
+"art",
+"electronics"
+],
+"k": "link",
+"d": "2018-10-04"
+},
+{
+"t": "iMAL",
+"u": "https://www.imal.org/en",
+"c": [
+"blogs"
+],
+"g": [
+"art",
+"electronics"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Webdesigner Depot",
+"u": "http://www.webdesignerdepot.com/",
+"c": [
+"blogs"
+],
+"g": [
+"web design"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Web Designer Wall",
+"u": "http://www.webdesignerwall.com/",
+"c": [
+"blogs"
+],
+"g": [
+"web design"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Smashing Magazine",
+"u": "http://www.smashingmagazine.com/",
+"c": [
+"blogs"
+],
+"g": [
+"web design"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Pattern Collect",
+"u": "https://patterncollect.com/",
+"c": [
+"inspiration"
+],
+"g": [
+"visual"
+],
+"k": "link",
+"d": "2020-12-17"
+},
+{
+"t": "Colossal",
+"u": "http://www.thisiscolossal.com/",
+"c": [
+"inspiration"
+],
+"g": [
+"visual"
+],
+"k": "link",
+"d": "2015-04-07"
+},
+{
+"t": "Abduzeedo",
+"u": "http://abduzeedo.com/",
+"c": [
+"inspiration"
+],
+"g": [
+"visual"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Dribbble",
+"u": "http://dribbble.com/",
+"c": [
+"inspiration"
+],
+"g": [
+"visual"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Weird Old Book Finder",
+"u": "https://weird-old-book-finder.glitch.me/",
+"c": [
+"inspiration"
+],
+"g": [
+"visual"
+],
+"k": "link",
+"d": "2024-03-18"
+},
+{
+"t": "Beyond Projects",
+"u": "https://beyondprojects.shayraviv.com/",
+"c": [
+"research"
+],
+"g": [
+"design research"
+],
+"k": "link",
+"d": "2025-01-31"
+},
+{
+"t": "Design Science Research Group",
+"u": "https://www.dsr-group.nl/",
+"c": [
+"research"
+],
+"g": [
+"design research"
+],
+"k": "link",
+"d": "2025-07-03"
+},
+{
+"t": "User oppression in human-computer interaction – Frederick van Amstel",
+"u": "https://fredvanamstel.com/journal/user-oppression-in-human-computer-interaction-a-dialectical-existential-perspective",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-27"
+},
+{
+"t": "Human-centred design: an emergent conceptual model",
+"u": "https://www.semanticscholar.org/paper/Human-centred-design%3A-An-emergent-conceptual-model-Zhang-Dong/b373e7200e81b5442e2b92d5d1ced61f66a430c6",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-28"
+},
+{
+"t": "Design Dichotomy: Are designers solving problems?",
+"u": "https://medium.com/dichotomies-in-design/design-dichotomy-are-designers-solving-problems-ffd99cd911b",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-30"
+},
+{
+"t": "Design and Dialectic",
+"u": "https://www.researchgate.net/publication/325405158_Design_and_Dialectic",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-30"
+},
+{
+"t": "Design history: key moments you should know",
+"u": "https://bootcamp.uxdesign.cc/design-history-key-moments-you-should-know-d403157a227",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-30"
+},
+{
+"t": "Rethinking Design Thinking: Part I",
+"u": "https://www.researchgate.net/publication/233510073_Rethinking_Design_Thinking_Part_I",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-30"
+},
+{
+"t": "Rethinking Design Thinking: Part II",
+"u": "https://www.researchgate.net/publication/298834011_Rethinking_Design_Thinking_Part_II",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-30"
+},
+{
+"t": "Frankel & Racine – The complex field of research (DRS 2010)",
+"u": "http://www.drs2010.umontreal.ca/data/PDF/043.pdf",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-10-30"
+},
+{
+"t": "Evaluating the efficacy and effectiveness of design methods",
+"u": "https://www.sciencedirect.com/science/article/pii/S0142694X23000455",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-10-30"
+},
+{
+"t": "Activating Play – design research study",
+"u": "https://www.researchgate.net/publication/282337629_Activating_Play_a_design_research_study_on_how_to_elicit_playful_interaction_from_teenagers/figures",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-10-30"
+},
+{
+"t": "Lower AI literacy predicts greater AI receptivity",
+"u": "https://journals.sagepub.com/doi/10.1177/00222429251314491",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2026-09-08"
+},
+{
+"t": "The core of ‘design thinking’ and its application",
+"u": "https://www.sciencedirect.com/science/article/pii/S0142694X11000603#bib8",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2026-09-25"
+},
+{
+"t": "Problem space, solution space, and design processes",
+"u": "https://www.linkedin.com/pulse/problem-space-solution-design-processes-beant-kaur-dhillon/",
+"c": [
+"theory"
+],
+"g": [
+"design research",
+"reader"
+],
+"k": "link",
+"d": "2024-05-27"
+},
+{
+"t": "NADR",
+"u": "https://nadr.nl/",
+"c": [
+"research"
+],
+"g": [
+"design research"
+],
+"k": "link",
+"d": "2026-12-17"
+},
+{
+"t": "Surfaces",
+"u": "https://palmdrop.github.io/surfaces/",
+"c": [
+"software"
+],
+"g": [
+"glitch"
+],
+"k": "link",
+"d": "2024-11-18"
+},
+{
+"t": "Ksawery Komputery – tools",
+"u": "https://ksawerykomputery.com/tools/",
+"c": [
+"software"
+],
+"g": [
+"glitch"
+],
+"k": "link",
+"d": "2026-06-10"
+},
+{
+"t": "Antlii",
+"u": "https://antlii.work/",
+"c": [
+"software"
+],
+"g": [
+"glitch"
+],
+"k": "link",
+"d": "2026-10-02"
+},
+{
+"t": "Digital Creativity tools",
+"u": "https://digitalcreativitytools.everythingability.com/activities/tools",
+"c": [
+"software"
+],
+"g": [
+"tools"
+],
+"k": "link",
+"d": "2024-03-20"
+},
+{
+"t": "AI generative art tools – pharmapsychotic",
+"u": "https://pharmapsychotic.com/tools.html",
+"c": [
+"software"
+],
+"g": [
+"tools"
+],
+"k": "link",
+"d": "2022-12-04"
+},
+{
+"t": "Chataigne",
+"u": "https://benjamin.kuperberg.fr/chataigne/en",
+"c": [
+"software"
+],
+"g": [
+"tools"
+],
+"k": "link",
+"d": "2024-08-17"
+},
+{
+"t": "Color Wheel – brandmark",
+"u": "http://brandmark.io/color-wheel/app/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2018-04-18"
+},
+{
+"t": "Colormind",
+"u": "http://colormind.io/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Adobe Color CC",
+"u": "https://color.adobe.com/nl/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "Coolors",
+"u": "https://coolors.co/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2018-05-30"
+},
+{
+"t": "Color Hunt",
+"u": "https://colorhunt.co/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2019-11-29"
+},
+{
+"t": "Dopely Colors",
+"u": "https://colors.dopely.top/explore",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2020-05-06"
+},
+{
+"t": "20+ beautiful color combinations",
+"u": "https://qodeinteractive.com/magazine/color-combinations/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2020-06-04"
+},
+{
+"t": "Two Color Combinations",
+"u": "https://2colors.colorion.co/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2020-12-07"
+},
+{
+"t": "Spectral.js",
+"u": "https://onedayofcrypto.art/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2023-04-25"
+},
+{
+"t": "Found Color",
+"u": "https://foundcolor.co/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2024-09-09"
+},
+{
+"t": "Colorify Rocks",
+"u": "https://colorify.rocks/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2025-01-05"
+},
+{
+"t": "Generative Pixels – color palette generator",
+"u": "https://generativepixels.app/",
+"c": [
+"software"
+],
+"g": [
+"color"
+],
+"k": "link",
+"d": "2025-02-18"
+},
+{
+"t": "Color Arrangement in Generative Art",
+"u": "https://tylerxhobbs.com/essays/2021/color-arrangement-in-generative-art",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Pianographique in Remembrance – Ars Electronica",
+"u": "https://ars.electronica.art/aeblog/en/2021/05/02/pianographique-in-remembrance/",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "link",
+"d": "2021-11-22"
+},
+{
+"t": "Inside Futurelab: Night Performances – Morphologies",
+"u": "https://www.youtube.com/watch?v=UaTZgfGTFdA",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "video",
+"d": "2022-01-17"
+},
+{
+"t": "0_BEGINNER Designing Generative Systems w/ P5.js",
+"u": "https://www.youtube.com/watch?list=PLyRZnpOSgMj3K8AV2I6UldnvTj6d_Zrf0&v=rTqvf0BkTNE&feature=youtu.be",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "video",
+"d": "2022-07-28"
+},
+{
+"t": "Generative Art Tools - How to Create with Code",
+"u": "https://www.youtube.com/watch?v=U0SPdom4oNg",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "video",
+"d": "2022-07-28"
+},
+{
+"t": "Instability of an Unsteered Bicycle",
+"u": "https://improbable.com/2021/03/18/instability-of-an-unsteered-bicycle/",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "The Generative Part of Generative Art",
+"u": "https://www.wking.dev/guides/the-generative-part-of-generative-art",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "link",
+"d": "2024-11-18"
+},
+{
+"t": "Nahuel Gerth",
+"u": "https://nahuelgerth.de/",
+"c": [
+"inspiration"
+],
+"g": [
+"genart"
+],
+"k": "link",
+"d": "2025-01-16"
+},
+{
+"t": "Designing Programs",
+"u": "https://designingprograms.bitbucket.io/index.html",
+"c": [
+"course"
+],
+"g": [
+"creative coding"
+],
+"k": "link",
+"d": "2019-11-11"
+},
+{
+"t": "Creative Code algorithms & techniques",
+"u": "https://www.notion.so/Creative-Code-algorithms-techniques-c5550ef2f7574126bdc77b09ed76651b",
+"c": [
+"course"
+],
+"g": [
+"creative coding"
+],
+"k": "link",
+"d": "2021-03-04"
+},
+{
+"t": "Intro to creative coding with p5.js – Matt DesLauriers",
+"u": "https://github.com/mattdesl/workshop-p5-intro",
+"c": [
+"course"
+],
+"g": [
+"creative coding"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Daniel Shiffman",
+"u": "http://www.shiffman.net/",
+"c": [
+"course"
+],
+"g": [
+"creative coding"
+],
+"k": "link",
+"d": "2014-04-08"
+},
+{
+"t": "Open Notify",
+"u": "http://open-notify.org/",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2016-10-12"
+},
+{
+"t": "Public APIs list",
+"u": "https://github.com/toddmotto/public-apis",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2016-10-12"
+},
+{
+"t": "Corpora – small corpuses of interesting data",
+"u": "https://github.com/dariusk/corpora",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2016-10-12"
+},
+{
+"t": "Awesome public datasets",
+"u": "https://github.com/caesar0301/awesome-public-datasets",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-14"
+},
+{
+"t": "OSM noise pollution",
+"u": "https://github.com/lukasmartinelli/osm-noise-pollution/blob/master/README.md",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-09-18"
+},
+{
+"t": "Exposing the Invisible",
+"u": "https://exposingtheinvisible.org/",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-10-25"
+},
+{
+"t": "Sea-level rise – CSIRO",
+"u": "http://www.cmar.csiro.au/sealevel/sl_hist_last_decades.html",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-03"
+},
+{
+"t": "NASA GISS temperature 1880-2016",
+"u": "https://www.datazar.com/file/full/f88aa708e-5388-4ed8-8507-ca61c1d6fbf3",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-06"
+},
+{
+"t": "World population by year – Worldometers",
+"u": "http://www.worldometers.info/world-population/world-population-by-year/",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-06"
+},
+{
+"t": "Global meteorite impacts",
+"u": "https://www.datazar.com/project/p4d8ab18f-9633-4642-8d13-429998d053cb",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-06"
+},
+{
+"t": "Natural catastrophes – Our World in Data",
+"u": "https://ourworldindata.org/natural-catastrophes/",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-06"
+},
+{
+"t": "dataviz.tools",
+"u": "http://dataviz.tools/",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-13"
+},
+{
+"t": "Population, total – World Bank",
+"u": "http://data.worldbank.org/indicator/SP.POP.TOTL",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-16"
+},
+{
+"t": "World temperature trend and projections",
+"u": "https://www.datazar.com/project/pfe443767-61a4-4b84-a3e2-12b235ba5b6d",
+"c": [
+"data"
+],
+"g": [
+"open data"
+],
+"k": "link",
+"d": "2017-02-06"
+},
+{
+"t": "Sorry, but we are not all designers – Neil Turner",
+"u": "https://uxdesign.cc/sorry-but-we-are-not-all-designers-7118ad35310f",
+"c": [
+"theory"
+],
+"g": [
+"design thinking"
+],
+"k": "link",
+"d": "2021-01-04"
+},
+{
+"t": "Undoing the toxic dogmatism of digital design",
+"u": "https://lisa-angela-fftv.medium.com/undoing-the-toxic-dogmatism-of-digital-design-4bda8c4a4eba",
+"c": [
+"theory"
+],
+"g": [
+"design thinking"
+],
+"k": "link",
+"d": "2020-12-09"
+},
+{
+"t": "Putting people first – Experientia",
+"u": "https://blog.experientia.com/",
+"c": [
+"theory"
+],
+"g": [
+"human centered design"
+],
+"k": "link",
+"d": "2020-04-23"
+},
+{
+"t": "CMD Methods Pack",
+"u": "http://cmdmethods.nl/",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2018-06-20"
+},
+{
+"t": "Delft Design Guide",
+"u": "https://arl.human.cornell.edu/PAGES_Delft/Delft_Design_Guide.pdf",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2018-10-10"
+},
+{
+"t": "Tools – Design with dilemmas",
+"u": "https://designwithdilemmas.com/tools",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Not Safe For Design",
+"u": "https://www.makeitpopgame.com/generator/",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Hyper Island Toolbox",
+"u": "https://toolbox.hyperisland.com/#",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Humane by Design",
+"u": "https://humanebydesign.com/",
+"c": [
+"methods"
+],
+"g": [
+"design methods"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Gillde – UI inspiration",
+"u": "https://gillde.com/user-interface-design-inspiration-32/",
+"c": [
+"inspiration"
+],
+"g": [
+"ui"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Storytelling in design",
+"u": "https://www.vectornator.io/blog/storytelling-in-design",
+"c": [
+"theory"
+],
+"g": [
+"interaction design"
+],
+"k": "link",
+"d": "2021-06-14"
+},
+{
+"t": "Laws of UX",
+"u": "https://lawsofux.com/",
+"c": [
+"theory"
+],
+"g": [
+"interaction design"
+],
+"k": "link",
+"d": "2021-02-03"
+},
+{
+"t": "10 interaction design rules you must never break",
+"u": "https://uxdesign.cc/10-interaction-design-rules-you-must-never-break-82a048b0240e",
+"c": [
+"theory"
+],
+"g": [
+"interaction design"
+],
+"k": "link",
+"d": "2020-07-02"
+},
+{
+"t": "Blinks – digital board game (Polygon)",
+"u": "https://www.polygon.com/2020/5/26/21270947/blinks-digital-board-game-kickstarter",
+"c": [
+"theory"
+],
+"g": [
+"interaction design"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Built for Mars – UX design cases",
+"u": "https://builtformars.com/",
+"c": [
+"theory"
+],
+"g": [
+"interaction design"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Blake Marques Carrington",
+"u": "https://www.youtube.com/channel/UCPUTrURA8b_DQ__Z-oCxtfg",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "video",
+"d": "2022-05-18"
+},
+{
+"t": "Darien Brito",
+"u": "https://darienbrito.com/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "IdzArd",
+"u": "https://idzard.com/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "The Interactive & Immersive HQ",
+"u": "https://interactiveimmersive.io/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Matthew Ragan (GitHub)",
+"u": "https://github.com/raganmd",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "CutMod tutorials",
+"u": "https://www.cutmod.com/tutorials",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Python in TouchDesigner – Matthew Ragan",
+"u": "https://matthewragan.com/teaching-resources/touchdesigner/python-in-touchdesigner/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Introduction To TouchDesigner 099",
+"u": "https://nvoid.github.io/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "MXZEHN tutorials",
+"u": "https://mxav.net/tutorials",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Origami and projection mapping – Joanie Lemercier",
+"u": "https://joanielemercier.com/origami/",
+"c": [
+"course"
+],
+"g": [
+"touchdesigner"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Stock photos that don’t suck",
+"u": "https://medium.com/@dustin/stock-photos-that-dont-suck-62ae4bcbe01b",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2015-10-10"
+},
+{
+"t": "CC Search",
+"u": "http://search.creativecommons.org/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2015-11-06"
+},
+{
+"t": "Alternatives to Unsplash for free stock photos",
+"u": "https://www.chriscollins.me/notes/alternatives-to-unsplash-for-free-stock-photos/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2020-01-12"
+},
+{
+"t": "Fugue – royalty free music",
+"u": "https://icons8.com/music/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2018-05-24"
+},
+{
+"t": "YouTube audio library",
+"u": "https://www.youtube.com/audiolibrary/music?nv=1",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2020-04-06"
+},
+{
+"t": "Free UI illustrations",
+"u": "https://designerup.co/blog/amazing-free-illustration-resources-and-how-to-use-them-in-ui-design/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2021-01-25"
+},
+{
+"t": "Mixkit art",
+"u": "https://mixkit.co/art/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2019-08-21"
+},
+{
+"t": "Generated Photos",
+"u": "https://generated.photos/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2019-09-18"
+},
+{
+"t": "Ikonate",
+"u": "https://ikonate.com/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2019-11-06"
+},
+{
+"t": "iconmonstr",
+"u": "https://iconmonstr.com/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2019-12-05"
+},
+{
+"t": "Humaaans",
+"u": "https://www.humaaans.com/",
+"c": [
+"assets"
+],
+"g": [
+"free assets"
+],
+"k": "link",
+"d": "2020-11-11"
+},
+{
+"t": "Portals: a networked mixed-reality playground",
+"u": "https://www.instructables.com/Portals-A-Networked-Mixed-Reality-Playground/",
+"c": [
+"studios"
+],
+"g": [
+"interfaces"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Mathieu Rivier",
+"u": "https://mathieurivier.ch/",
+"c": [
+"studios"
+],
+"g": [
+"interfaces"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Pauline Saglio",
+"u": "https://www.sagl.io/",
+"c": [
+"studios"
+],
+"g": [
+"interfaces"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Guidelines for designing with and for people with dementia",
+"u": "https://www.researchgate.net/publication/340716474_Guidelines_for_Designing_with_and_for_People_with_Dementia",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Cognitive Load Theory – Plass, Moreno, Brünken",
+"u": "https://books.google.nl/books?hl=en&lr=&id=mFJe8ZnAb3EC&oi=fnd&pg=PR5&dq=cognitive+load+theory&ots=8xerHeL6-8&sig=ZtReZjflqCN18B-C8s8woq1U1gE#v=onepage&q=cognitive%20load%20theory&f=false",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Embodied Empowerment – Jelle van Dijk",
+"u": "http://www.jellevandijk.org/embodiedempowerment/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Jakob – Kingston University eprint",
+"u": "https://eprints.kingston.ac.uk/id/eprint/30132/1/Jakob-A-29602.pdf",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "ElliQ",
+"u": "https://elliq.com/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Kunst in de zorg",
+"u": "https://www.kunstindezorg.com/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Materialising Memories",
+"u": "https://www.materialisingmemories.com/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Webinar 'Ontwerpen voor én met mensen met dementie'",
+"u": "https://www.youtube.com/watch?v=DGpqd7LEOfs",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "video",
+"d": "2022-07-28"
+},
+{
+"t": "Fontys livestream 17 juni 2021 (design & dementie)",
+"u": "https://fontys.mediamission.nl/Mediasite/Play/d32608dc849c4157b3ab71a05c1df74f1d",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Eveline Wouters en Monica Veeger in gesprek over hun boek 'Ontwerpen voor zorg en welzijn'",
+"u": "https://www.youtube.com/watch?v=AC4kff_6NO4",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "video",
+"d": "2022-07-28"
+},
+{
+"t": "Maarten Houben – publications",
+"u": "https://maartenhouben.be/publications",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Kasper Bormans",
+"u": "https://www.kasperbormans.be/nl/home/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Paul Devos – research",
+"u": "https://www.researchgate.net/profile/Paul-Devos-2/research",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "David Unbehaun",
+"u": "https://www.wineme.uni-siegen.de/en/team/unbehaun/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "TU Dublin – arrow book chapter",
+"u": "https://arrow.tudublin.ie/cgi/viewcontent.cgi?article=1020&context=ahfrcbks",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Design thinking in health care (PubMed)",
+"u": "https://pubmed.ncbi.nlm.nih.gov/30264690/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Dementia Lab Conference 2022",
+"u": "https://www.dementialabconference.com/",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Warm Technology – design for and with people living with dementia",
+"u": "https://link.springer.com/chapter/10.1007/978-3-030-32835-1_3",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Unmet needs of older persons in residential care",
+"u": "https://www.researchgate.net/publication/352849963_Unmet_Needs_of_Older_Persons_with_and_Without_Depression_in_Residential_Homes",
+"c": [
+"dementia"
+],
+"g": [
+"design",
+"dementia",
+"care"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Interactive art – DARE 2000 (ACM)",
+"u": "https://dl.acm.org/doi/pdf/10.1145/354666.354677",
+"c": [
+"inspiration"
+],
+"g": [
+"interactive art"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "Light Art Space",
+"u": "https://lightartspace.org/programme",
+"c": [
+"inspiration"
+],
+"g": [
+"interactive art"
+],
+"k": "link",
+"d": "2023-03-15"
+},
+{
+"t": "ÜBERVIZ",
+"u": "https://uberviz.io/",
+"c": [
+"inspiration"
+],
+"g": [
+"interactive art"
+],
+"k": "link",
+"d": "2024-01-06"
+},
+{
+"t": "KIKK Festival",
+"u": "https://www.kikk.be/",
+"c": [
+"festivals"
+],
+"g": [
+"festival"
+],
+"k": "link",
+"d": "2022-07-28"
+},
+{
+"t": "NODE festival",
+"u": "https://nodeforum.org/activities/festival/",
+"c": [
+"festivals"
+],
+"g": [
+"festival"
+],
+"k": "link",
+"d": "2022-07-28"
 }
 ]
